@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Quiénes Somos - ByteStart{% endblock %}
+
+{% block content %}
+<section id="quienes-somos" class="about">
+    <div class="container">
+        <div class="section-header">
+            <h2>Quiénes Somos</h2>
+            <p>Conoce más sobre nuestra empresa y equipo</p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p>ByteStart nació de la pasión por crear soluciones digitales que realmente importan. Somos un equipo de desarrolladores, diseñadores y estrategas digitales comprometidos con impulsar el éxito de nuestros clientes.</p>
+                <p>Nos consideramos aliados digitales, no simplemente proveedores. Trabajamos codo a codo con nuestros clientes para entender sus necesidades y transformarlas en realidades digitales.</p>
+                <p>Nuestra filosofía se basa en tres pilares fundamentales: <strong>innovación</strong> constante, <strong>rapidez</strong> de ejecución y entrega de <strong>resultados medibles</strong>.</p>
+            </div>
+            <div class="about-image">
+                <img src="{{ url_for('static', filename='images/team.jpg') }}" alt="Equipo ByteStart" class="about-img">
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

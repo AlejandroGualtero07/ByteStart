@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}ByteStart - Impulsamos tus ideas digitales{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="{{ url_for('static', filename='images/LOGOBYTESTART.png') }}" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="{{ url_for('index') }}" class="logo">
+                <!-- Logo como imagen -->
+                <img src="{{ url_for('static', filename='images/LOGO_BYTESTART.png') }}" alt="ByteStart Logo" width="40" height="40">
+                yte<span class="logo-accent">Start</span>
+            </a>
+            <nav>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="{{ url_for('index') }}" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="{{ url_for('about') }}" class="nav-link">Quiénes Somos</a></li>
+                    <li class="nav-item"><a href="{{ url_for('services') }}" class="nav-link">Servicios</a></li>
+                    <li class="nav-item"><a href="{{ url_for('projects') }}" class="nav-link">Proyectos</a></li>
+                    <li class="nav-item"><a href="{{ url_for('testimonials') }}" class="nav-link">Testimonios</a></li>
+                    <li class="nav-item"><a href="{{ url_for('contact') }}" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <a href="{{ url_for('index') }}" class="logo footer-logo">
+                        <img src="{{ url_for('static', filename='images/LOGOBYTESTART.png') }}" alt="ByteStart Logo" width="30" height="30">
+                        yte<span class="logo-accent">Start</span>
+                    </a>
+                    <p>Impulsamos tus ideas digitales, desde el primer byte.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="{{ url_for('index') }}">Inicio</a></li>
+                        <li><a href="{{ url_for('about') }}">Quiénes Somos</a></li>
+                        <li><a href="{{ url_for('services') }}">Servicios</a></li>
+                        <li><a href="{{ url_for('projects') }}">Proyectos</a></li>
+                        <li><a href="{{ url_for('testimonials') }}">Testimonios</a></li>
+                        <li><a href="{{ url_for('contact') }}">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <p>📱 <a href="tel:+573245671023">+57 324 567 1023</a></p>
+                    <p>📧 <a href="mailto:info@bytestart.com">info@bytestart.com</a></p>
+                    <p>📍 Bogotá, Colombia</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ByteStart. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

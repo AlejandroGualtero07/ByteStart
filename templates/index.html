@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}ByteStart - Impulsamos tus ideas digitales{% endblock %}
+
+{% block content %}
+<section id="inicio" class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1 class="hero-title animate">Impulsamos tus ideas digitales, <span class="logo-accent">desde el primer byte</span></h1>
+            <p class="hero-subtitle animate delay-1">Transformamos visiones en experiencias digitales excepcionales que generan impacto y resultados medibles.</p>
+            <a href="{{ url_for('projects') }}" class="btn animate delay-2">Conoce nuestros proyectos</a>
+        </div>
+        <div class="hero-image">
+            <img src="{{ url_for('static', filename='images/Inicio_ByteStart.jpeg') }}" alt="ByteStart - Soluciones Digitales" class="hero-img">
+        </div>
+    </div>
+</section>
+{% endblock %}

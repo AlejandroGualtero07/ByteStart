@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Proyectos - ByteStart{% endblock %}
+
+{% block content %}
+<section id="proyectos" class="projects">
+    <div class="container">
+        <div class="projects-header">
+            <h2>Nuestros Proyectos</h2>
+            <p>Ejemplos de nuestro trabajo en diferentes industrias y soluciones</p>
+        </div>
+        
+        <div class="projects-filter">
+            <button class="filter-btn active">Todos</button>
+            <button class="filter-btn">Desarrollo Web</button>
+            <button class="filter-btn">Publicidad</button>
+            <button class="filter-btn">Sistemas</button>
+        </div>
+        
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img">Mockup Proyecto Web</div>
+                <div class="project-info">
+                    <h3>Plataforma E-commerce</h3>
+                    <p>Desarrollo de tienda online con integración de pasarelas de pago y panel de administración.</p>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-img">Mockup Campaña Digital</div>
+                <div class="project-info">
+                    <h3>Campaña Sector Salud</h3>
+                    <p>Estrategia digital integral que aumentó leads en un 150% para cliente del sector salud.</p>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-img">Mockup Sistema</div>
+                <div class="project-info">
+                    <h3>Sistema de Gestión</h3>
+                    <p>Software personalizado para automatización de procesos empresariales.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
